@@ -58,3 +58,28 @@
   * When I am on the home or `/posts/:postId` page:
     * I can delete the game if I am the creator
       * Just in case I change my mind about selling or inventory is out
+
+# Lists
+## Create Lists
+* As a logged in user I wanna be able to create lists to store posts in
+  * When I am on the `/lists/new` page:
+     * I can create a list with an image and description
+         * So I can store the posts I possibly want to buy later or to compare all in one place
+
+## Edit Lists
+* As a logged in user I wanna be able to edit the list name and/or image
+  * When I am on the `/lists/:listId/edit` page:
+    * I can update the name and/or image of the list
+       * Just in case I made an error or change my mind about the picture
+
+## View Posts
+* As a logged in user, I want to be able to view all of my lists in one place
+  * When I am on the `/lists` page:
+    * I can view all of my lists I have created
+      * So that I can compare posts or buy them if I have made a decision
+
+## Delete Posts
+* As a logged in user, I want to be able to delete a list I have created
+  * When I am on the `/lists/:listId` page:
+    * I can delete the list
+      * Just in case I change my mind about the list or I have bought everything on the list
