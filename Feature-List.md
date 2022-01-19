@@ -1,6 +1,6 @@
 # 1. New Account Creation, Login/Log-out, and Guest/Demo Logins
 * Users can sign up, login, and log out.
-* Users can't use certain features (such as posts, following, lists, reviews) until they have a created account.
+* Users can't use certain features (such as posts, lists, reviews) until they have a created account.
 * When users are logged in should be redirected to the home page
 * There will be a Demo Login to show functionality of website
 
