@@ -7,6 +7,6 @@
 # Lists Page
 ![Lists Page](https://github.com/dnlflores/poke-up/blob/main/res/poke-up-6.jpg)
 # Post Page
-![Post Page](https://github.com/dnlflores/poke-up/blob/main/res/poke-up-5.jpg)
+![Post Page](https://github.com/dnlflores/poke-up/blob/main/res/poke-up-7.jpg)
 # Profile Page
 ![Profile Page](https://github.com/dnlflores/poke-up/blob/main/res/poke-up-3.jpg)
