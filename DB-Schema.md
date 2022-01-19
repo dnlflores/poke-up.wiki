@@ -1,1 +1,1 @@
-![Database Schema](https://github.com/dnlflores/poke-up/blob/main/res/db-schema-rev.png)
+![Database Schema](https://github.com/dnlflores/poke-up/blob/main/res/db-schema.png)
