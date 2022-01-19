@@ -12,3 +12,5 @@
 
 # 3. Lists
 * Logged in users can create, edit, view and delete their own lists
+* Lists will display the name of the post and the image
+* Can click on the post in the list and be directed to the post page
