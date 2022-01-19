@@ -60,26 +60,51 @@
       * Just in case I change my mind about selling or inventory is out
 
 # Lists
-## Create Lists
+## Create List
 * As a logged in user I wanna be able to create lists to store posts in
   * When I am on the `/lists/new` page:
      * I can create a list with an image and description
          * So I can store the posts I possibly want to buy later or to compare all in one place
 
-## Edit Lists
+## Edit List
 * As a logged in user I wanna be able to edit the list name and/or image
   * When I am on the `/lists/:listId/edit` page:
     * I can update the name and/or image of the list
        * Just in case I made an error or change my mind about the picture
 
-## View Posts
+## View List
 * As a logged in user, I want to be able to view all of my lists in one place
   * When I am on the `/lists` page:
     * I can view all of my lists I have created
       * So that I can compare posts or buy them if I have made a decision
 
-## Delete Posts
+## Delete List
 * As a logged in user, I want to be able to delete a list I have created
   * When I am on the `/lists/:listId` page:
     * I can delete the list
       * Just in case I change my mind about the list or I have bought everything on the list
+
+# Reviews
+## Create Review
+* As a logged in user I wanna be able to create a review on a pos
+  * When I am on the `/posts/:postId/` page:
+     * I can create a new review
+         * So I can express how I feel about the post
+
+## Edit Review
+* As a logged in user I wanna be able to edit the reviews I make
+  * When I am on the `/posts/:postId` page:
+    * I can update the content of the review
+       * Just in case I made an error or change my mind about what I said
+
+## View Reviews
+* As a logged in or logged out user, I want to be able to view all of the reviews on a post
+  * When I am on the `/posts/:postId` page:
+    * I can view all of reviews on a post
+      * So that I can make an opinion about the post
+
+## Delete Review
+* As a logged in user, I want to be able to delete a review I have created
+  * When I am on the `/posts/:postId` page:
+    * I can delete the post
+      * Just in case I change my mind about the post or they have changed the product
