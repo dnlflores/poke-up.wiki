@@ -108,3 +108,10 @@
   * When I am on the `/posts/:postId` page:
     * I can delete the post
       * Just in case I change my mind about the post or they have changed the product
+
+# Categories
+## View Categories
+* As a logged in or logged out user, I want to be able to view all of the posts in a category
+  * When I am on the `/posts/:categoryName` page:
+    * I can view all of the posts in that category
+      * So I can narrow what posts I want to buy
