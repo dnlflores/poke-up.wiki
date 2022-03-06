@@ -9,4 +9,10 @@
 # Post Page
 ![Post Page](https://github.com/dnlflores/poke-up/blob/main/res/poke-up-5.jpg)
 # Profile Page
-![Profile Page](https://github.com/dnlflores/poke-up/blob/main/res/poke-up-3.jpg)
+![Profile Page](https://github.com/dnlflores/poke-up/blob/main/res/poke-up-8.jpg)
+# Chats Page
+![Chats Page](https://github.com/dnlflores/poke-up/blob/main/res/poke-up-7.jpg)
+# Messages Page
+![Messages Page](https://github.com/dnlflores/poke-up/blob/main/res/poke-up-9.jpg)
+# Messaging Page
+![Messaging Page](https://github.com/dnlflores/poke-up/blob/main/res/poke-up-10.jpg)
